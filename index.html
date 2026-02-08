@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Intro To Tailwind CSS</title>
+</head>
+<body class="text-center">
+    <h1 class="text-5xl" >Welcome to Tailwind CSS</h1>
+    <h3 class="text-xl font-semibold">Getting Started with Utility-First CSS</h3>
+    <p class=" bg-linear-to-bl from-violet-500 to-fuchsia-500">Tailwind CSS is a utility-first CSS framework that provides low-level utility classes to build custom designs without leaving your HTML. It allows you to rapidly build custom user interfaces without writing custom CSS.</p>
+    <button class="bg-green-900"">Click Me</button>
+    <section class="w-1/2 mx-auto border ">
+        <h3 class="my-4">My section title</h3>
+        <h3 class="text-3xl mb-4">My section subtitle</h3>
+        <p class="p-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae eos odio nostrum tempore nisi. Laboriosam, facilis natus esse iste distinctio nesciunt ex laudantium ad in commodi facere assumenda quos dolore fuga perspiciatis? Aspernatur voluptatem accusantium debitis nihil commodi fugit sint amet aliquid optio, ex reprehenderit illum dolorum enim perferendis aperiam omnis corrupti eum? Repudiandae similique maiores sit nostrum delectus nemo, aliquam inventore minus, architecto dolorum enim quaerat, odit quo est eum! Ea, minima fugiat? Accusantium, saepe esse illum at sed et facere minima blanditiis a, incidunt nobis illo beatae nam sapiente animi earum, quod maxime nisi dolore repudiandae impedit? Recusandae?</p>
+    </section>
+    <!-- responsive -->
+     <section class="md:bg-green-600 lg:bg-yellow-600">
+        <h3 class="text-3xl mt-4 mb-4">Responsive Design</h3>
+        <p class="p-4">Tailwind CSS provides responsive utility classes that allow you to create designs that adapt to different screen sizes. You can use prefixes like sm:, md:, lg:, and xl: to apply styles at specific breakpoints. For example, you can use sm:bg-red-500 to apply a red background color on small screens and above.</p>
+     </section>
+     <!-- flexbox -->
+      <section class="lg:flex ">
+        <div class="w-96 h-32 text-3xl bg-purple-500 border-4 border-red-900">Item-1</div>
+        <div class="w-96 h-32 text-3xl bg-purple-500 border-4 border-red-900">Item-2</div>
+        <div class="w-96 h-32 text-3xl bg-purple-500 border-4 border-red-900">Item-3</div>
+        <div class="w-96 h-32 text-3xl bg-purple-500 border-4 border-red-900">Item-4</div>
+      </section>
+      <section class="flex justify-center">
+        <div class="w-72 h-32 text-3xl bg-orange-500 border-4 border-red-900 ">Box-1</div>
+        <div class="w-72 h-32 text-3xl bg-orange-500 border-4 border-red-900">Box-2</div>
+        <div class="w-72 h-32 text-3xl bg-orange-500 border-4 border-red-900">Box-3</div>
+      </section>
+      <!-- grid -->
+       <section class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-4">
+        <div class="w-full h-32 text-3xl bg-blue-500 border-4 border-red-900">Grid Item 1</div>
+        <div class="w-full h-32 text-3xl bg-blue-500 border-4 border-red-900">Grid Item 2</div>
+        <div class="w-full h-32 text-3xl bg-blue-500 border-4 border-red-900">Grid Item 3</div>
+        <div class="w-full h-32 text-3xl bg-blue-500 border-4 border-red-900">Grid Item 4</div>
+        <div class="w-full h-32 text-3xl bg-blue-500 border-4 border-red-900">Grid Item 5</div>
+        <div class="w-full h-32 text-3xl bg-blue-500 border-4 border-red-900">Grid Item 6</div>
+        </section>
+        <section>
+          <h3 class="text-5xl bg-red-500 ">Tailwind CSS</h3>
+        </section>
+</body>
+</html>
